@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>ACCOUNTPRO — Business Accounting</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">A</span><div><b>ACCOUNTPRO</b><small>BUSINESS ACCOUNTING</small></div></div>
+      <div class="nav-label">WORKSPACE</div>
+      <button class="nav active" data-page="overview">▦ <span>Overview</span></button>
+      <button class="nav" data-page="company">▣ <span>Company Setup</span></button>
+      <button class="nav" data-page="invoices">▤ <span>Invoices & GST</span></button>
+      <button class="nav" data-page="parties">♙ <span>Customers & Suppliers</span></button>
+      <button class="nav" data-page="products">◇ <span>Products & Stock</span></button>
+      <button class="nav" data-page="payments">₹ <span>Payments & Banking</span></button>
+      <button class="nav" data-page="expenses">↗ <span>Expenses</span></button>
+      <button class="nav" data-page="payroll">♧ <span>Payroll</span></button>
+      <div class="nav-label">ACCOUNTS & REPORTS</div>
+      <button class="nav" data-page="reports">▥ <span>Reports</span></button>
+      <button class="nav" data-page="team">♧ <span>Staff & Permissions</span></button>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Private workspace</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <div><span class="eyebrow">BUSINESS WORKSPACE</span><h1 id="pageTitle">Overview</h1></div>
+        <div class="top-actions"><span class="role-chip">ADMIN PREVIEW</span><button class="avatar">A</button></div>
+      </header>
+
+      <section class="page active" id="overview">
+        <div class="welcome"><div><span class="eyebrow gold">YOUR BUSINESS, IN CONTROL</span><h2>Good business starts<br>with clear numbers.</h2><p>Set up your company and start recording your accounts.</p></div><div class="welcome-icon">₹</div></div>
+        <div class="stats">
+          <article class="stat"><span>Total Sales</span><strong>₹0.00</strong><small>Current financial year</small></article>
+          <article class="stat"><span>Total Purchases</span><strong>₹0.00</strong><small>Current financial year</small></article>
+          <article class="stat"><span>Receivables</span><strong>₹0.00</strong><small>Customer outstanding</small></article>
+          <article class="stat"><span>Payables</span><strong>₹0.00</strong><small>Supplier outstanding</small></article>
+        </div>
+        <div class="section-head"><div><span class="eyebrow">GET STARTED</span><h3>Set up your workspace</h3></div></div>
+        <div class="quick-grid">
+          <button class="quick" data-go="company"><i>▣</i><b>Company profile</b><small>Add your own name, logo, address and GSTIN</small></button>
+          <button class="quick" data-go="invoices"><i>▤</i><b>Create invoice</b><small>Enter items, tax rates and customer details</small></button>
+          <button class="quick" data-go="parties"><i>♙</i><b>Add a customer</b><small>Maintain customer and supplier ledgers</small></button>
+          <button class="quick" data-go="products"><i>◇</i><b>Add products</b><small>Set HSN, price, GST and opening stock</small></button>
+        </div>
+        <div class="notice"><b>First setup:</b> No company name, GSTIN, invoice number or tax rate is pre-filled. Enter your own details in the relevant section.</div>
+      </section>
+
+      <section class="page" id="company">
+        <div class="section-head"><div><span class="eyebrow">BUSINESS PROFILE</span><h3>Company Setup</h3><p>All company details are manually editable.</p></div></div>
+        <form class="panel form-grid" data-demo-form>
+          <label>Company / Business Name<input placeholder="Enter company name"></label>
+          <label>GSTIN<input placeholder="Enter GSTIN (optional)"></label>
+          <label>Mobile Number<input placeholder="Enter mobile number"></label>
+          <label>Email Address<input type="email" placeholder="Enter email"></label>
+          <label class="wide">Business Address<textarea placeholder="Enter complete address"></textarea></label>
+          <label>State<input placeholder="Enter state"></label>
+          <label>State Code<input placeholder="Enter state code"></label>
+          <label>Bank Name<input placeholder="Enter bank name"></label>
+          <label>IFSC<input placeholder="Enter IFSC"></label>
+          <div class="wide"><button class="primary" type="submit">Save profile preview</button><span class="form-msg"></span></div>
+        </form>
+      </section>
+
+      <section class="page" id="invoices">
+        <div class="section-head"><div><span class="eyebrow">SALES & TAX</span><h3>Invoice & GST Billing</h3><p>Enter invoice and GST details manually.</p></div></div>
+        <form class="panel form-grid" data-demo-form>
+          <label>Invoice Number<input placeholder="Enter invoice number"></label>
+          <label>Invoice Date<input type="date"></label>
+          <label>Customer Name<input placeholder="Enter customer name"></label>
+          <label>Customer GSTIN<input placeholder="Optional GSTIN"></label>
+          <label>Place of Supply<input placeholder="State / place"></label>
+          <label>Supply Type<select><option value="">Select type</option><option>Intra-state (CGST + SGST)</option><option>Inter-state (IGST)</option></select></label>
+          <label>Item Description<input placeholder="Product / service"></label>
+          <label>HSN / SAC<input placeholder="Enter HSN / SAC"></label>
+          <label>Quantity<input type="number" min="0" step="0.01" placeholder="0"></label>
+          <label>Rate (₹)<input type="number" min="0" step="0.01" placeholder="0.00"></label>
+          <label>GST Rate<select><option value="">Select GST rate</option><option>0%</option><option>5%</option><option>12%</option><option>18%</option><option>28%</option><option>Custom rate</option></select></label>
+          <label>Discount (₹)<input type="number" min="0" step="0.01" placeholder="0.00"></label>
+          <div class="wide"><button class="primary" type="submit">Save invoice preview</button><span class="form-msg"></span></div>
+        </form>
+      </section>
+
+      <section class="page" id="parties">
+        <div class="section-head"><div><span class="eyebrow">PARTY ACCOUNTS</span><h3>Customers & Suppliers</h3></div></div>
+        <form class="panel form-grid" data-demo-form>
+          <label>Party Type<select><option>Customer</option><option>Supplier</option></select></label>
+          <label>Party Name<input placeholder="Enter name"></label>
+          <label>Mobile<input placeholder="Enter mobile"></label>
+          <label>GSTIN<input placeholder="Optional GSTIN"></label>
+          <label class="wide">Address<textarea placeholder="Enter address"></textarea></label>
+          <div class="wide"><button class="primary" type="submit">Save party preview</button><span class="form-msg"></span></div>
+        </form>
+      </section>
+
+      <section class="page" id="products">
+        <div class="section-head"><div><span class="eyebrow">INVENTORY</span><h3>Products & Stock</h3></div></div>
+        <form class="panel form-grid" data-demo-form>
+          <label>Product Name<input placeholder="Enter product name"></label><label>SKU / Code<input placeholder="Optional code"></label>
+          <label>HSN / SAC<input placeholder="Enter HSN / SAC"></label><label>Unit<input placeholder="Nos, Kg, Box..."></label>
+          <label>Sale Price (₹)<input type="number" placeholder="0.00"></label><label>Purchase Price (₹)<input type="number" placeholder="0.00"></label>
+          <label>GST Rate (%)<input type="number" placeholder="0"></label><label>Opening Stock<input type="number" placeholder="0"></label>
+          <div class="wide"><button class="primary" type="submit">Save product preview</button><span class="form-msg"></span></div>
+        </form>
+      </section>
+
+      <section class="page" id="payments"><div class="section-head"><div><span class="eyebrow">CASH & BANK</span><h3>Payments & Banking</h3></div></div><div class="panel"><p>Payment In / Out, cash, bank, UPI, cheque and reconciliation screens are planned for the next build step.</p></div></section>
+      <section class="page" id="expenses"><div class="section-head"><div><span class="eyebrow">BUSINESS COSTS</span><h3>Expenses</h3></div></div><div class="panel"><p>Record and categorize business expenses in the next build step.</p></div></section>
+      <section class="page" id="payroll"><div class="section-head"><div><span class="eyebrow">TEAM PAYMENTS</span><h3>Payroll</h3></div></div><div class="panel"><p>Staff attendance, salary, advances, deductions and payslips are planned for the next build step.</p></div></section>
+      <section class="page" id="reports"><div class="section-head"><div><span class="eyebrow">BUSINESS INTELLIGENCE</span><h3>Reports</h3></div></div><div class="panel"><p>Ledger, Trial Balance, Profit & Loss, Balance Sheet, GST summaries and exports are planned for the next build step.</p></div></section>
+      <section class="page" id="team"><div class="section-head"><div><span class="eyebrow">ACCESS CONTROL</span><h3>Staff & Permissions</h3></div></div><div class="panel"><p>Admin + unlimited staff accounts with permission-based access will be implemented with secure authentication before production use.</p></div></section>
+      <footer>ACCOUNTPRO <span>•</span> Starter workspace <span>•</span> Private business software</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
